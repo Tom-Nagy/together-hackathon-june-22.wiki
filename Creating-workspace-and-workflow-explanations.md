@@ -1,3 +1,8 @@
+# GitPod workflow 
+
+
+## Cretae workspace / Code and create PR
+
 Here are a few explanations on how to proceed about coding, creating a PR and reviewing and merging the code to the main branch.
 Youtube videos are availablle from the CI slack (https://code-institute-room.slack.com/archives/C03HR93TATH/p1655295935261189)
 
@@ -14,3 +19,16 @@ Youtube videos are availablle from the CI slack (https://code-institute-room.sla
   - Your PR needs to be reviewed before merging into the main branch to avoid and fix merge-conflicts.
   - Checkout from your 'working' branch to your main branch and do a `git pull origin main` to make sure you have the latest version and then create a new branch and so on ...
     
+## Workflow command
+
+- `git pull origin main`
+- `git checkout -b <branch-name>`
+- get some coding done
+- `git add .`
+- `git commit -m "commit message"`
+- `git pull origin <branch-name>`
+- merge the code from github if no conflicts
+- `git checkout main`
+- `git pull origin main`
+- create new branch and so on ...
+
