@@ -1,4 +1,4 @@
-# Django workflow and common command
+# Django workflow
 
 ## How it works?
 
