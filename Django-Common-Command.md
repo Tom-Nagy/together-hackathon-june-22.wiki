@@ -3,7 +3,7 @@
 ## `python3 manage.py runserver`
 - This will run the project locally and open a 8000 port
 
-## `python3 manage.py startapp`
+## `python3 manage.py startapp <app-name>`
 - This will create a new app
 
 ## `python3 manage.py createsuperuser`
