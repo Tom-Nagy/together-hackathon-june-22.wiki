@@ -15,6 +15,6 @@
 - Then run `python3 manage.py makemigrations` to actually run the makemigrations
 
 ## `python3 manage.py migrate --plan`
-- used when creating a new app or modifying/creating models after makemigrations.
+- used when creating or modifying models after makemigrations.
 - This will show all the planned migrate
 - Then run `python3 manage.py migrate` to actually run migrate
