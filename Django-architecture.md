@@ -1,5 +1,3 @@
-# Django workflow
-
 ## How it works?
 
 The django architecture is simplifying how to build functionalities. I like to think of them as objects.  
